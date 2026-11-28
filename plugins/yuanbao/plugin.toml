@@ -1,0 +1,10 @@
+name = "yuanbao"
+version = "0.1.0"
+description = "Tencent Yuanbao bot channel (hand-encoded protobuf over websocket)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["bot.yuanbao.tencent.com", "bot-wss.yuanbao.tencent.com"]
+env = ["YUANBAO_APP_ID", "YUANBAO_APP_SECRET", "YUANBAO_BOT_ID", "YUANBAO_WS_URL", "YUANBAO_API_DOMAIN"]

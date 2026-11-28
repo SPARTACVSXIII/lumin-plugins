@@ -1,0 +1,8 @@
+{
+  "name": "lumin-plugin-zalouser",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "zca-js": "2.2.0"
+  }
+}

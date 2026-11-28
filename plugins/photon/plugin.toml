@@ -1,0 +1,10 @@
+name = "photon"
+version = "0.1.0"
+description = "iMessage channel via Photon Spectrum cloud (spectrum-ts Node sidecar)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["app.photon.codes", "spectrum.photon.codes", "*.photon.codes"]
+env = ["PHOTON_PROJECT_ID", "PHOTON_PROJECT_SECRET", "PHOTON_NODE"]

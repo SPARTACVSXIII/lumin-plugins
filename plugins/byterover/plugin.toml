@@ -1,0 +1,12 @@
+name = "byterover"
+version = "0.1.0"
+description = "ByteRover context tree (a local service) as a memory backend"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["memory"]
+
+# A local service: the proxy reaches a loopback host only when it is named
+# here exactly. Set BYTEROVER_BASE_URL, and list its host if it is not this one.
+[egress]
+hosts = ["localhost"]
+env = ["BYTEROVER_API_KEY", "BYTEROVER_BASE_URL"]

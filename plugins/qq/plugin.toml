@@ -1,0 +1,10 @@
+name = "qq"
+version = "0.1.0"
+description = "QQ Bot channel (official bot API gateway websocket + REST)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["bots.qq.com", "api.sgroup.qq.com", "*.qq.com"]
+env = ["QQ_APP_ID", "QQ_CLIENT_SECRET"]

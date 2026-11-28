@@ -1,0 +1,10 @@
+name = "mem0"
+version = "0.1.0"
+description = "Mem0 hosted memory (api.mem0.ai) as a memory backend"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["memory"]
+
+[egress]
+hosts = ["api.mem0.ai"]
+env = ["MEM0_API_KEY", "MEM0_NAMESPACE", "MEM0_BASE_URL"]

@@ -1,0 +1,12 @@
+name = "hindsight"
+version = "0.1.0"
+description = "Hindsight memory (self-hosted hindsight-api on localhost:8888) as a memory backend"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["memory"]
+
+# Self-hosted by default. The proxy reaches a loopback host only when it is
+# named here exactly; point HINDSIGHT_BASE_URL elsewhere and list that host.
+[egress]
+hosts = ["localhost"]
+env = ["HINDSIGHT_API_KEY", "HINDSIGHT_NAMESPACE", "HINDSIGHT_BASE_URL"]

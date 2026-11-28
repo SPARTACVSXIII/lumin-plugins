@@ -1,0 +1,10 @@
+name = "dingtalk"
+version = "0.1.0"
+description = "DingTalk bot channel (Stream Mode websocket, replies via sessionWebhook)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["api.dingtalk.com", "oapi.dingtalk.com", "*.dingtalk.com"]
+env = ["DINGTALK_CLIENT_ID", "DINGTALK_CLIENT_SECRET"]

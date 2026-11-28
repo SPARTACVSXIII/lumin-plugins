@@ -1,0 +1,10 @@
+name = "simplex"
+version = "0.1.0"
+description = "SimpleX Chat channel via a local simplex-chat websocket daemon"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["127.0.0.1", "localhost"]
+env = ["SIMPLEX_WS_URL", "SIMPLEX_AUTO_ACCEPT"]

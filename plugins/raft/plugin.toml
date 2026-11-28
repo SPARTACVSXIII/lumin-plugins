@@ -1,0 +1,10 @@
+name = "raft"
+version = "0.1.0"
+description = "Raft agent bridge: loopback wake-hint HTTP server for the raft CLI"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["127.0.0.1"]
+env = ["RAFT_PROFILE", "RAFT_BRIDGE_PORT", "RAFT_BIN"]

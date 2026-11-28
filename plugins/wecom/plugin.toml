@@ -1,0 +1,10 @@
+name = "wecom"
+version = "0.1.0"
+description = "WeCom (WeChat Work) AI bot channel over the aibot websocket"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["openws.work.weixin.qq.com"]
+env = ["WECOM_BOT_ID", "WECOM_SECRET", "WECOM_WEBSOCKET_URL"]

@@ -1,0 +1,10 @@
+name = "zalo"
+version = "0.1.0"
+description = "Zalo Bot API channel (getUpdates long-poll + sendMessage)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["bot-api.zaloplatforms.com"]
+env = ["ZALO_BOT_TOKEN", "ZALO_API_URL"]

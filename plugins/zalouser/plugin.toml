@@ -1,0 +1,10 @@
+name = "zalouser"
+version = "0.1.0"
+description = "Zalo personal-account channel via a zca-js Node sidecar"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["*.zalo.me", "*.zaloapp.com", "*.zadn.vn"]
+env = ["ZALOUSER_CREDENTIALS", "ZALOUSER_NODE"]

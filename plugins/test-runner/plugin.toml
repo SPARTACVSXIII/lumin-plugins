@@ -1,0 +1,13 @@
+name = "test-runner"
+version = "0.1.0"
+description = "Run cargo test, cargo nextest or npm test and get structured failures (name, file:line, message)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["tools"]
+# The tests build and write in the project (target/, node_modules/.cache), which
+# the plugin sandbox forbids. Honoured for user-scope installs only.
+sandbox = false
+
+[egress]
+hosts = []
+env = []

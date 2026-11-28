@@ -1,0 +1,10 @@
+name = "clickclack"
+version = "0.1.0"
+description = "ClickClack channel (realtime event polling + REST message posting)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["*"]
+env = ["CLICKCLACK_BASE_URL", "CLICKCLACK_TOKEN", "CLICKCLACK_WORKSPACE"]

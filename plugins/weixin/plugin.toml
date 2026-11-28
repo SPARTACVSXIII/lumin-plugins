@@ -1,0 +1,10 @@
+name = "weixin"
+version = "0.1.0"
+description = "WeChat (Weixin) bot channel via the iLink bot API long-poll"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["ilinkai.weixin.qq.com", "*.weixin.qq.com"]
+env = ["WEIXIN_TOKEN", "WEIXIN_ACCOUNT_ID", "WEIXIN_BASE_URL"]

@@ -1,0 +1,8 @@
+{
+  "name": "lumin-plugin-photon",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "spectrum-ts": "12.7.0"
+  }
+}

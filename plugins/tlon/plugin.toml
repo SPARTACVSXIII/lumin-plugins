@@ -1,0 +1,10 @@
+name = "tlon"
+version = "0.1.0"
+description = "Tlon / Urbit channel: login with +code, channel SSE, pokes to reply"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["*.tlon.network", "127.0.0.1", "localhost"]
+env = ["TLON_URL", "TLON_CODE", "TLON_SHIP"]

@@ -1,0 +1,70 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+────────────
+ Nextest run ID 4d448924-2bad-4272-accc-9c9b32e40080 with nextest profile: default
+    Starting 4 tests across 1 binary
+        PASS [   0.011s] (1/4) fx tests::adds
+        FAIL [   0.010s] (2/4) fx tests::wrong_sum
+  stdout ───
+
+    running 1 test
+    test tests::wrong_sum ... FAILED
+
+    failures:
+
+    failures:
+        tests::wrong_sum
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+  stderr ───
+
+    thread 'tests::wrong_sum' (192169892) panicked at src/lib.rs:11:22:
+    assertion `left == right` failed: sum is off
+      left: 3
+     right: 4
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+        FAIL [   0.011s] (3/4) fx tests::unwrap_none
+  stdout ───
+
+    running 1 test
+    test tests::unwrap_none ... FAILED
+
+    failures:
+
+    failures:
+        tests::unwrap_none
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+  stderr ───
+
+    thread 'tests::unwrap_none' (192169894) panicked at src/lib.rs:17:53:
+    called `Option::unwrap()` on a `None` value
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+        FAIL [   0.013s] (4/4) fx tests::explicit_panic
+  stdout ───
+
+    running 1 test
+    test tests::explicit_panic ... FAILED
+
+    failures:
+
+    failures:
+        tests::explicit_panic
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+  stderr ───
+
+    thread 'tests::explicit_panic' (192169895) panicked at src/lib.rs:14:27:
+    boom: bad state
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+────────────
+     Summary [   0.014s] 4 tests run: 1 passed, 3 failed, 0 skipped
+        FAIL [   0.010s] (2/4) fx tests::wrong_sum
+        FAIL [   0.011s] (3/4) fx tests::unwrap_none
+        FAIL [   0.013s] (4/4) fx tests::explicit_panic
+error: test run failed

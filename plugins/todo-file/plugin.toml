@@ -1,0 +1,13 @@
+name = "todo-file"
+version = "0.1.0"
+description = "/todo-file: add, list and tick off items in the project's TODO.md"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["commands"]
+# The command writes TODO.md in the project, which the plugin sandbox forbids.
+# Honoured for user-scope installs only.
+sandbox = false
+
+[egress]
+hosts = []
+env = []

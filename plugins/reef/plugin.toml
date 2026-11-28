@@ -1,0 +1,10 @@
+name = "reef"
+version = "0.1.0"
+description = "Reef end-to-end encrypted claw-to-claw messaging via an @noble Node sidecar"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["*"]
+env = ["REEF_RELAY_URL", "REEF_HANDLE", "REEF_KEY_EPOCH", "REEF_NODE", "REEF_POLL_MS", "REEF_WS"]

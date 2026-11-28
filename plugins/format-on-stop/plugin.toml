@@ -1,0 +1,13 @@
+name = "format-on-stop"
+version = "0.1.0"
+description = "Run the project's formatter on the files a turn changed when the agent stops; never commits"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["hooks"]
+# Formatting rewrites files in the project, which the plugin sandbox forbids.
+# Honoured for user-scope installs only.
+sandbox = false
+
+[egress]
+hosts = []
+env = []

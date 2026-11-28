@@ -1,0 +1,10 @@
+name = "retaindb"
+version = "0.1.0"
+description = "RetainDB hosted memory (api.retaindb.com) as a memory backend"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["memory"]
+
+[egress]
+hosts = ["api.retaindb.com"]
+env = ["RETAINDB_API_KEY", "RETAINDB_NAMESPACE", "RETAINDB_BASE_URL"]

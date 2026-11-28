@@ -1,0 +1,10 @@
+name = "buzz"
+version = "0.1.0"
+description = "Buzz Nostr relay chat channel (NIP-42 auth, BIP-340 signed kind-9 messages)"
+entry = "python3"
+args = ["plugin.py"]
+capabilities = ["channels"]
+
+[egress]
+hosts = ["*"]
+env = ["BUZZ_RELAY_URL", "BUZZ_PRIVATE_KEY", "BUZZ_CHANNELS", "BUZZ_AUTH_TAG"]
